@@ -1,0 +1,485 @@
+{
+  "common": {
+    "theme": {
+      "fonts": {
+        "primary": "var(--font-manrope)",
+        "heading": "var(--font-manrope)",
+        "accent": "var(--font-instrument)"
+      }
+    },
+    "metadata": {
+      "title": "Workora | HR Consultancy",
+      "description": "Workora helps businesses attract, develop and retain the right talent — talent acquisition, executive search, training, HR consulting, staffing, career guidance, HR outsourcing and RPO. Contact us today.",
+      "icon": "/images/favicon.png",
+      "lang": "en"
+    },
+    "company": {
+      "name": "Workora",
+      "tagline": "People Today. Stronger Businesses Tomorrow.",
+      "logo": "/images/logo.webp",
+      "logoLight": "/images/logo-white.webp",
+      "logoAlt": "Workora HR Consultancy",
+      "logoWidth": 1068,
+      "logoHeight": 246,
+      "contactItems": [
+        {
+          "id": "location",
+          "icon": "LuMapPin",
+          "title": "Our Location",
+          "lines": ["123 Workora Avenue,", "New York, NY 10001, USA"],
+          "url": "https://www.google.com/maps?q=123%20Workora%20Avenue%2C%20New%20York%2C%20NY%2010001%2C%20USA"
+        },
+        {
+          "id": "call-us",
+          "icon": "LuPhone",
+          "title": "Help Line",
+          "lines": ["+1 00000000"],
+          "url": "tel:+100000000"
+        },
+        {
+          "id": "email-us",
+          "icon": "LuMail",
+          "title": "Email Us",
+          "lines": ["info@xyz.com"],
+          "url": "mailto:info@xyz.com"
+        },
+        {
+          "id": "working-hours",
+          "icon": "LuClock",
+          "title": "Working Hours",
+          "lines": ["Mon - Sat: 9:00 AM - 6:00 PM,", "Sunday: Closed"],
+          "url": ""
+        }
+      ],
+      "socialLinks": [
+        { "id": "facebook", "icon": "FaFacebookF", "label": "Facebook", "url": "https://www.facebook.com/" },
+        { "id": "linkedin", "icon": "FaLinkedinIn", "label": "LinkedIn", "url": "https://www.linkedin.com/" },
+        { "id": "instagram", "icon": "FaInstagram", "label": "Instagram", "url": "https://www.instagram.com/" },
+        { "id": "youtube", "icon": "FaYoutube", "label": "YouTube", "url": "https://www.youtube.com/" }
+      ]
+    },
+    "Footer": {
+      "description": "Connecting the right talent with the right opportunities. We help businesses build stronger teams and empower professionals to achieve their career goals.",
+      "quickLinksTitle": "Quick Links",
+      "servicesTitle": "Our Services",
+      "servicesUrl": "#services",
+      "contactTitle": "Get In Touch",
+      "copyrightText": "© {year} Workora. All Rights Reserved. Powered by Lestow."
+    }
+  },
+  "categories": {
+    "HRConsultancy": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "HRConsultancyHeader1": {
+              "logoUrl": "/",
+              "homeLabel": "Workora — back to top",
+              "navLinks": [
+                { "id": "home", "label": "Home", "url": "#home" },
+                { "id": "about-us", "label": "About Us", "url": "#about" },
+                { "id": "services", "label": "Services", "url": "#services" },
+                { "id": "team", "label": "Team", "url": "#team" },
+                { "id": "testimonials", "label": "Testimonials", "url": "#testimonials" },
+                { "id": "faqs", "label": "FAQs", "url": "#faqs" },
+                { "id": "contact-us", "label": "Contact Us", "url": "#contact" }
+              ],
+              "buttonText": "Contact Us",
+              "buttonUrl": "#contact",
+              "mainNavLabel": "Main navigation",
+              "mobileNavLabel": "Mobile navigation",
+              "openMenuLabel": "Open menu",
+              "closeMenuLabel": "Close menu"
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "HRConsultancyHero1": {
+              "id": "home",
+              "label": "People Today. Stronger Businesses Tomorrow.",
+              "titleTop": "Strategic",
+              "titleAccent": "HR Solutions",
+              "titleBottom": "for Your Growing Business",
+              "description": "We help businesses attract, develop and retain the right talent with tailored HR strategies that drive long-term success.",
+              "buttonText": "Contact Us",
+              "buttonUrl": "#contact",
+              "callLabel": "Call our help line",
+              "images": {
+                "portrait": "/images/hero-woman.webp",
+                "portraitAlt": "Smiling Workora HR consultant holding a tablet",
+                "top": "/images/hero-handshake.webp",
+                "topAlt": "A new hire shaking hands with a hiring manager",
+                "bottom": "/images/hero-team.webp",
+                "bottomAlt": "A team working together at their laptops"
+              },
+              "trust": {
+                "avatars": ["/images/client-arjun-mehta.webp", "/images/client-priya-sharma.webp", "/images/client-karan-malhotra.webp"],
+                "value": "500+",
+                "text": "businesses trust Workora"
+              },
+              "card": {
+                "value": "12K+",
+                "label": "Candidates Placed"
+              }
+            }
+          }
+        },
+        "About": {
+          "variants": {
+            "HRConsultancyAbout1": {
+              "id": "about",
+              "label": "About Us",
+              "titleTop": "Empowering Careers",
+              "titleAccent": "Building Stronger Businesses",
+              "description": "At Workora, we connect talent with opportunity, fostering growth, success, and a brighter future for individuals and businesses alike. Our people-first approach helps organizations build high-performing teams and enables professionals to achieve their career goals.",
+              "image": "/images/about-meeting.webp",
+              "imageAlt": "Workora consultants discussing hiring plans with a client",
+              "badge": {
+                "value": "25+",
+                "label": "Years of Experience"
+              },
+              "features": [
+                {
+                  "id": "talent",
+                  "icon": "LuUsers",
+                  "title": "Connecting Talent with Opportunity",
+                  "text": "We bridge the gap between skilled professionals and forward-thinking companies, ensuring the right fit for long-term success."
+                },
+                {
+                  "id": "partner",
+                  "icon": "LuTrendingUp",
+                  "title": "Your Partner in Workforce Success",
+                  "text": "We provide strategic HR solutions that help businesses grow, improve workforce performance, and create lasting impact."
+                }
+              ],
+              "buttonText": "Contact Us",
+              "buttonUrl": "#contact"
+            }
+          }
+        },
+        "Impact": {
+          "variants": {
+            "HRConsultancyImpact1": {
+              "id": "impact",
+              "label": "Our Impact",
+              "titleTop": "Creating Opportunities",
+              "titleAccent": "Building Brighter Futures",
+              "description": "Our numbers reflect the trust businesses and professionals place in us, and the positive impact we create together.",
+              "image": "/images/impact-bg.webp",
+              "stats": [
+                { "id": "clients", "icon": "LuSmile", "value": "500+", "label": "Happy Clients" },
+                { "id": "placed", "icon": "LuUserCheck", "value": "12K+", "label": "Candidates Placed" },
+                { "id": "years", "icon": "LuAward", "value": "25+", "label": "Years of Experience" },
+                { "id": "satisfaction", "icon": "LuHeartHandshake", "value": "98%", "label": "Client Satisfaction" }
+              ]
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "HRConsultancyServices1": {
+              "id": "services",
+              "label": "Our Services",
+              "titleTop": "Comprehensive HR Solutions",
+              "titleAccent": "for a Stronger Tomorrow",
+              "description": "We provide end-to-end HR services designed to help businesses attract, develop and retain the right talent while empowering professionals to achieve their career goals.",
+              "buttonText": "Contact Us",
+              "buttonUrl": "#contact",
+              "swipeHint": "Swipe to see all services",
+              "previousLabel": "Previous services",
+              "nextLabel": "Next services",
+              "items": [
+                {
+                  "id": "talent-acquisition",
+                  "title": "Talent Acquisition",
+                  "text": "Helping businesses find the right talent with a strategic and streamlined hiring approach.",
+                  "image": "/images/service-talent-acquisition.webp"
+                },
+                {
+                  "id": "executive-search",
+                  "title": "Executive Search",
+                  "text": "Identifying and placing leadership talent to drive business growth and long-term success.",
+                  "image": "/images/service-executive-search.webp"
+                },
+                {
+                  "id": "training-development",
+                  "title": "Training & Development",
+                  "text": "Building skills and capabilities through tailored learning and development programs.",
+                  "image": "/images/service-training-development.webp"
+                },
+                {
+                  "id": "hr-consulting",
+                  "title": "HR Consulting",
+                  "text": "Strategic HR solutions to improve organizational performance and build stronger teams.",
+                  "image": "/images/service-hr-consulting.webp"
+                },
+                {
+                  "id": "staffing-solutions",
+                  "title": "Staffing Solutions",
+                  "text": "Flexible staffing solutions to meet your business needs across various industries.",
+                  "image": "/images/service-staffing-solutions.webp"
+                },
+                {
+                  "id": "career-guidance",
+                  "title": "Career Guidance",
+                  "text": "Personalized support to help professionals explore opportunities and achieve their career goals.",
+                  "image": "/images/service-career-guidance.webp"
+                },
+                {
+                  "id": "hr-outsourcing",
+                  "title": "HR Outsourcing",
+                  "text": "Streamlined HR operations so you can focus on what matters most — your core business.",
+                  "image": "/images/service-hr-outsourcing.webp"
+                },
+                {
+                  "id": "recruitment-process-outsourcing",
+                  "title": "Recruitment Process Outsourcing",
+                  "text": "End-to-end recruitment solutions for faster, smarter, and more efficient hiring.",
+                  "image": "/images/service-recruitment-process-outsourcing.webp"
+                }
+              ]
+            }
+          }
+        },
+        "Why": {
+          "variants": {
+            "HRConsultancyWhy1": {
+              "id": "why-us",
+              "label": "Why Choose Us",
+              "titleTop": "The Foundation of Our",
+              "titleAccent": "Excellence",
+              "description": "Our success is built on experience, people, and a commitment to connecting the right talent with the right opportunities. We deliver personalized hiring solutions, industry expertise, and long-term partnerships that drive real results.",
+              "image": "/images/why-consultant.webp",
+              "imageAlt": "Workora HR consultant in the office",
+              "quote": "Your growth and success are at the heart of everything we do.",
+              "since": {
+                "label": "Since",
+                "year": "2015",
+                "text": "Delivering trusted HR and recruitment solutions, empowering businesses and professionals worldwide."
+              },
+              "features": [
+                {
+                  "id": "experienced-team",
+                  "icon": "LuUsers",
+                  "title": "Experienced Team",
+                  "text": "A team of recruitment experts with years of industry experience."
+                },
+                {
+                  "id": "customized-solutions",
+                  "icon": "LuTarget",
+                  "title": "Customized Solutions",
+                  "text": "Tailored hiring strategies to meet your unique business needs."
+                },
+                {
+                  "id": "proven-track-record",
+                  "icon": "LuAward",
+                  "title": "Proven Track Record",
+                  "text": "A history of successful placements across multiple industries."
+                },
+                {
+                  "id": "long-term-partnerships",
+                  "icon": "LuHandshake",
+                  "title": "Long-Term Partnerships",
+                  "text": "Building lasting relationships through trust, transparency, and results."
+                }
+              ]
+            }
+          }
+        },
+        "Process": {
+          "variants": {
+            "HRConsultancyProcess1": {
+              "id": "process",
+              "label": "Our Process",
+              "titleTop": "From Enquiry",
+              "titleAccent": "to Results",
+              "description": "Share your hiring needs with us and our experts will provide a customized solution with the right candidates for your business.",
+              "steps": [
+                { "id": "submit", "number": "01", "icon": "LuFileText", "title": "Submit Enquiry", "text": "Fill out the form with your requirements." },
+                { "id": "consult", "number": "02", "icon": "LuMessagesSquare", "title": "Our Consultation", "text": "Our experts will understand your hiring needs." },
+                { "id": "quote", "number": "03", "icon": "LuClipboardCheck", "title": "Get a Custom Quote", "text": "Receive a tailored solution within 24 hours." },
+                { "id": "hire", "number": "04", "icon": "LuRocket", "title": "Start Hiring", "text": "Begin the hiring process with the right talent." }
+              ]
+            }
+          }
+        },
+        "Team": {
+          "variants": {
+            "HRConsultancyTeam1": {
+              "id": "team",
+              "label": "Our Team",
+              "titleTop": "Our People",
+              "titleAccent": "Make the Difference",
+              "description": "A passionate team of experts dedicated to connecting talent with opportunity and driving success for individuals and businesses.",
+              "members": [
+                { "id": "ryan-carter", "name": "Ryan Carter", "role": "HR Director", "image": "/images/team-ryan-carter.webp" },
+                { "id": "james-mitchell", "name": "James Mitchell", "role": "Talent Manager", "image": "/images/team-james-mitchell.webp" },
+                { "id": "ethan-brooks", "name": "Ethan Brooks", "role": "Payroll Specialist", "image": "/images/team-ethan-brooks.webp" },
+                { "id": "daniel-foster", "name": "Daniel Foster", "role": "Compliance Officer", "image": "/images/team-daniel-foster.webp" }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "HRConsultancyTestimonials1": {
+              "id": "testimonials",
+              "label": "Testimonials",
+              "titleTop": "Success Stories from Our",
+              "titleAccent": "Clients and Candidates",
+              "description": "Trusted by businesses and professionals, our services have made meaningful impact on careers and organizations.",
+              "ratingValue": "5.0",
+              "ratingText": "Average rating from our clients and candidates",
+              "previousLabel": "Previous testimonial",
+              "nextLabel": "Next testimonial",
+              "showLabel": "Show testimonial from",
+              "items": [
+                {
+                  "id": "arjun-mehta",
+                  "name": "Arjun Mehta",
+                  "role": "HR Manager, TechNova Solutions",
+                  "avatar": "/images/client-arjun-mehta.webp",
+                  "quote": "Workora helped us find the right talent quickly and efficiently. Their professionalism and understanding of our requirements made the entire hiring process seamless.",
+                  "rating": 5
+                },
+                {
+                  "id": "priya-sharma",
+                  "name": "Priya Sharma",
+                  "role": "Marketing Executive",
+                  "avatar": "/images/client-priya-sharma.webp",
+                  "quote": "The team at Workora truly understands career goals. They guided me at every step and helped me secure a role that perfectly matches my skills and aspirations.",
+                  "rating": 5
+                },
+                {
+                  "id": "karan-malhotra",
+                  "name": "Karan Malhotra",
+                  "role": "Director, GrowthEdge Media",
+                  "avatar": "/images/client-karan-malhotra.webp",
+                  "quote": "We have been working with Workora for over 3 years. Their commitment, speed, and quality of candidates have been exceptional. Highly recommended!",
+                  "rating": 5
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "HRConsultancyFaq1": {
+              "id": "faqs",
+              "label": "Help Center",
+              "titleTop": "Frequently Asked",
+              "titleAccent": "Questions",
+              "description": "Find answers about our hiring solutions, candidate support, and working with Workora.",
+              "help": {
+                "image": "/images/faq-experts.webp",
+                "label": "Need More Help?",
+                "title": "Talk to Our Experts",
+                "text": "Our team can help you find the right next step for your hiring needs.",
+                "buttonText": "Contact Us",
+                "buttonUrl": "#contact"
+              },
+              "items": [
+                {
+                  "id": "services",
+                  "question": "What HR services does Workora provide?",
+                  "answer": "Workora provides talent acquisition, executive search, training and development, HR consulting, staffing solutions, career guidance, HR outsourcing, and recruitment process outsourcing."
+                },
+                {
+                  "id": "specific-role",
+                  "question": "Can you help with a specific role or hiring need?",
+                  "answer": "Yes. Share the role, skills, experience level, and timing you have in mind through our contact form. Our team will review your requirements and discuss a suitable approach."
+                },
+                {
+                  "id": "executive-search",
+                  "question": "How do you approach executive search?",
+                  "answer": "We start by understanding your organization and leadership needs, then identify and assess candidates for their experience and fit with your goals and culture."
+                },
+                {
+                  "id": "career-guidance",
+                  "question": "Can Workora help me with career guidance?",
+                  "answer": "Our career guidance service offers personalized support to help professionals plan their development and work toward their career goals. Contact our team to discuss what support you need."
+                },
+                {
+                  "id": "after-enquiry",
+                  "question": "What happens after I send an enquiry?",
+                  "answer": "Our team reviews the details you provide and follows up to understand your goals, requirements, and the best way to support your organization."
+                },
+                {
+                  "id": "time-to-fill",
+                  "question": "How long does it take to fill a role?",
+                  "answer": "Timing depends on the role, experience required, and hiring process. After discussing your requirements, our team can provide a more useful estimate for your search."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "HRConsultancyContact1": {
+              "id": "contact",
+              "label": "Get In Touch",
+              "titleTop": "Let’s Start a",
+              "titleAccent": "Conversation",
+              "description": "We connect talent with opportunity, fostering growth, success, and a brighter future for individuals and businesses alike.",
+              "image": "/images/contact-office.webp",
+              "promises": [
+                { "id": "right-talent", "icon": "LuUserCheck", "title": "Right Talent", "text": "Connect with pre-screened and qualified professionals." },
+                { "id": "quick-response", "icon": "LuClock", "title": "Quick Response", "text": "Our team will get back to you within 24 hours." },
+                { "id": "no-obligation", "icon": "LuShieldCheck", "title": "No Obligation", "text": "Get expert advice with no commitment." }
+              ],
+              "form": {
+                "title": "Send Us",
+                "titleAccent": "a Message",
+                "description": "Fill out the form below and our team will get in touch with you."
+              }
+            }
+          }
+        },
+        "ContactForm": {
+          "variants": {
+            "HRConsultancyContactForm1": {
+              "fields": {
+                "firstName": { "label": "First Name", "placeholder": "Enter your first name", "required": true },
+                "lastName": { "label": "Last Name", "placeholder": "Enter your last name", "required": true },
+                "phone": { "label": "Phone Number", "placeholder": "Enter your phone number", "required": true },
+                "email": { "label": "Email Address", "placeholder": "Enter your email address", "required": true },
+                "message": { "label": "Message", "placeholder": "Write message...", "required": true }
+              },
+              "button": "Submit Message",
+              "sending": "Sending...",
+              "note": "Your details are safe with us. We reply within 24 hours.",
+              "successTitle": "Thank you, {name}!",
+              "success": "Your message has been sent. Our team will get back to you within 24 hours.",
+              "closeLabel": "Close message"
+            }
+          }
+        }
+      },
+      "templateComponents": {
+        "template-1": {
+          "shared": {
+            "Header": "HRConsultancyHeader1",
+            "Footer": "common.Footer"
+          },
+          "pages": {
+            "home": {
+              "components": [
+                { "key": "Hero", "component": "HRConsultancyHero1" },
+                { "key": "About", "component": "HRConsultancyAbout1" },
+                { "key": "Impact", "component": "HRConsultancyImpact1" },
+                { "key": "Services", "component": "HRConsultancyServices1" },
+                { "key": "Why", "component": "HRConsultancyWhy1" },
+                { "key": "Process", "component": "HRConsultancyProcess1" },
+                { "key": "Team", "component": "HRConsultancyTeam1" },
+                { "key": "Testimonials", "component": "HRConsultancyTestimonials1" },
+                { "key": "Faq", "component": "HRConsultancyFaq1" },
+                { "key": "Contact", "component": "HRConsultancyContact1" }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
