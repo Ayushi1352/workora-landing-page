@@ -13,10 +13,10 @@ export const WhySection = ({ data }: { data?: WhyData }) => {
   return (
     <section id={data.id} className="scroll-mt-[4.5rem] bg-[var(--color-bg-main)] py-[var(--section-gap)] lg:scroll-mt-[5.25rem]">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:grid-cols-2 sm:px-6 lg:grid-cols-[1.02fr_0.86fr_1fr] lg:gap-12 lg:px-8">
-        <div className="flex flex-col sm:col-span-2 lg:col-span-1">
+        <div className="flex flex-col gap-8 sm:col-span-2 lg:col-span-1">
           <SectionHeading label={data.label} titleTop={data.titleTop} titleAccent={data.titleAccent} description={data.description} />
 
-          <div data-reveal className="mt-8 flex items-center gap-5 rounded-[1.5rem] bg-[var(--color-bg-cream)] p-5 ring-1 ring-[var(--color-border-warm)] sm:p-6 lg:mt-auto">
+          <div data-reveal className="flex items-center gap-5 rounded-[1.5rem] bg-[var(--color-bg-cream)] p-5 ring-1 ring-[var(--color-border-warm)] sm:p-6 lg:mt-auto">
             <div className="shrink-0 text-center">
               <span className="block font-heading text-xs font-bold uppercase tracking-[0.2em] text-[var(--color-primary)]">{data.since.label}</span>
               <span className="block font-accent text-[3rem] italic leading-none text-[var(--color-heading)]">{data.since.year}</span>
@@ -35,7 +35,8 @@ export const WhySection = ({ data }: { data?: WhyData }) => {
           </figure>
         </div>
 
-        <ul className="grid content-between gap-3">
+        {/* on phones the list ends the section: pull it down by the cards' own padding so the space below matches other sections */}
+        <ul className="grid content-between gap-3 max-sm:-mb-4">
           {data.features.map((feature, index) => (
             <li
               key={feature.id}
@@ -50,7 +51,7 @@ export const WhySection = ({ data }: { data?: WhyData }) => {
                 </span>
               </span>
               <span>
-                <span className="block font-heading text-lg font-bold text-[var(--color-heading)]">{feature.title}</span>
+                <span className="block font-heading text-lg font-bold text-[var(--color-heading)] transition-colors group-hover:text-[var(--color-primary)]">{feature.title}</span>
                 <span className="mt-1 block text-[0.9375rem] leading-relaxed text-[var(--color-text-muted)]">{feature.text}</span>
               </span>
             </li>

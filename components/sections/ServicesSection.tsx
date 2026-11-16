@@ -42,7 +42,7 @@ export const ServicesSection = ({ data }: { data?: ServicesData }) => {
 
         <ul
           ref={track}
-          className="-mx-4 mt-10 flex snap-x snap-mandatory scroll-px-4 gap-4 overflow-x-auto px-4 pb-2 [scrollbar-width:none] sm:-mx-6 sm:scroll-px-6 sm:px-6 lg:mx-0 lg:mt-12 lg:grid lg:grid-cols-4 lg:gap-5 lg:overflow-visible lg:p-0 [&::-webkit-scrollbar]:hidden"
+          className="-mx-4 mt-10 flex snap-x snap-mandatory scroll-px-4 gap-4 overflow-x-auto px-4 pb-2 [scrollbar-width:none] sm:-mx-6 sm:scroll-px-6 sm:px-6 lg:mx-0 lg:mt-10 lg:grid lg:grid-cols-4 lg:gap-5 lg:overflow-visible lg:p-0 [&::-webkit-scrollbar]:hidden"
         >
           {data.items.map((service, index) => (
             <li
@@ -51,7 +51,7 @@ export const ServicesSection = ({ data }: { data?: ServicesData }) => {
               data-reveal-delay={(index % 4) * 90}
               className="group w-[80%] shrink-0 snap-start rounded-[1.5rem] bg-[var(--color-bg-main)] p-2.5 shadow-[0_1rem_2rem_-1.75rem_var(--color-shadow-photo)] ring-1 ring-[var(--color-border)] transition-[transform,box-shadow] duration-300 hover:-translate-y-1.5 hover:shadow-[0_1.75rem_3rem_-1.75rem_var(--color-shadow-card)] sm:w-[calc(50%-0.5rem)] md:w-[calc(40%-0.5rem)] lg:w-auto"
             >
-              <div className="relative aspect-[16/9] overflow-hidden rounded-[1.125rem]">
+              <div className="relative aspect-[2/1] overflow-hidden rounded-[1.125rem]">
                 <Image
                   quality={85}
                   src={service.image}
@@ -64,7 +64,7 @@ export const ServicesSection = ({ data }: { data?: ServicesData }) => {
                   {String(index + 1).padStart(2, "0")}
                 </span>
               </div>
-              <div className="px-2.5 pb-2.5 pt-4">
+              <div className="px-2.5 pb-2 pt-3.5">
                 <h3 className="font-heading text-[1.0625rem] font-bold leading-snug text-[var(--color-heading)] transition-colors group-hover:text-[var(--color-primary)]">
                   {service.title}
                 </h3>

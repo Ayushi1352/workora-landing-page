@@ -99,7 +99,7 @@ export const Header = ({ data, company }: { data?: HeaderData; company: CompanyD
       >
         <div className="mx-auto flex h-[4.5rem] max-w-7xl items-center justify-between gap-6 px-4 sm:px-6 lg:h-[5.25rem] lg:px-8">
           <Link href={data.logoUrl} onClick={goHome} aria-label={data.homeLabel} className="shrink-0">
-            <Image src={company.logo} alt={company.logoAlt} width={company.logoWidth} height={company.logoHeight} preload sizes="200px" className="h-9 w-auto sm:h-10 lg:h-11" />
+            <Image src={company.logo} alt={company.logoAlt} width={company.logoWidth} height={company.logoHeight} preload sizes="200px" className="h-9 w-auto lg:h-11" />
           </Link>
 
           <nav aria-label={data.mainNavLabel} className="hidden items-center gap-1 lg:flex">
@@ -134,7 +134,7 @@ export const Header = ({ data, company }: { data?: HeaderData; company: CompanyD
                 </span>
               </a>
             )}
-            <a href={data.buttonUrl} className={`${buttonStyles.primary} h-11 px-6 max-sm:hidden lg:h-12`}>
+            <a href={data.buttonUrl} className={`${buttonStyles.primary} h-12 px-6 max-lg:hidden`}>
               {data.buttonText}
               <Icon name="LuArrowRight" className={arrowClass} strokeWidth={2.4} />
             </a>
@@ -151,7 +151,7 @@ export const Header = ({ data, company }: { data?: HeaderData; company: CompanyD
           </div>
         </div>
 
-        {/* phones and tablets: a panel that drops down under the bar, only as tall as its links (scrolls if they do not fit) */}
+        {/* phones and tablets (same look on both): a one-column panel that drops down under the bar, only as tall as its links (scrolls if they do not fit) */}
         <nav
           id="mobile-menu"
           aria-label={data.mobileNavLabel}
@@ -161,7 +161,7 @@ export const Header = ({ data, company }: { data?: HeaderData; company: CompanyD
           }`}
         >
           <div className="min-h-0 overflow-y-auto">
-            <ul className="mx-auto grid max-w-7xl gap-1 px-4 py-3 sm:grid-cols-2 sm:px-6">
+            <ul className="mx-auto grid max-w-7xl gap-1 px-4 py-3 sm:px-6">
               {data.navLinks.map((link) => {
                 const current = sectionId(link.url) === active;
                 return (
@@ -180,7 +180,7 @@ export const Header = ({ data, company }: { data?: HeaderData; company: CompanyD
                 );
               })}
             </ul>
-            <div className="mx-auto grid max-w-7xl gap-2.5 border-t border-[var(--color-border)] px-4 py-4 sm:grid-cols-2 sm:px-6">
+            <div className="mx-auto grid max-w-7xl gap-2.5 border-t border-[var(--color-border)] px-4 py-4 sm:px-6">
               <a href={data.buttonUrl} onClick={() => setOpen(false)} className={`${buttonStyles.primary} w-full`}>
                 {data.buttonText}
                 <Icon name="LuArrowRight" className={arrowClass} strokeWidth={2.4} />

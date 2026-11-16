@@ -22,7 +22,7 @@ const commonData = templateData.common;
 export default function Home() {
   return (
     <main className="flex-1">
-      <HeroSection data={sectionData.Hero?.variants?.HRConsultancyHero1} company={commonData.company} />
+      <HeroSection data={sectionData.Hero?.variants?.HRConsultancyHero1} />
       <AboutSection data={sectionData.About?.variants?.HRConsultancyAbout1} />
       <ImpactSection data={sectionData.Impact?.variants?.HRConsultancyImpact1} />
       <ServicesSection data={sectionData.Services?.variants?.HRConsultancyServices1} />

@@ -39,23 +39,22 @@ export interface SocialLink {
 
 export interface CompanyData {
   name: string;
-  tagline: string;
   logo: string;
   logoLight: string;
   logoAlt: string;
   logoWidth: number;
   logoHeight: number;
   contactItems: ContactItem[];
-  socialLinks: SocialLink[];
 }
 
 export interface FooterData {
   description: string;
   quickLinksTitle: string;
-  servicesTitle: string;
-  servicesUrl: string;
   contactTitle: string;
+  socialLinks: SocialLink[];
   copyrightText: string;
+  /** the short phrases on the right of the copyright bar */
+  motto: string[];
 }
 
 export interface HeaderData {
@@ -86,28 +85,11 @@ export interface IconCard {
 
 export interface HeroData extends SplitTitle {
   id: string;
-  label: string;
   description: string;
   buttonText: string;
   buttonUrl: string;
-  callLabel: string;
-  images: {
-    portrait: string;
-    portraitAlt: string;
-    top: string;
-    topAlt: string;
-    bottom: string;
-    bottomAlt: string;
-  };
-  trust: {
-    avatars: string[];
-    value: string;
-    text: string;
-  };
-  card: {
-    value: string;
-    label: string;
-  };
+  image: string;
+  imageAlt: string;
 }
 
 export interface AboutData extends SplitTitle {
@@ -121,8 +103,6 @@ export interface AboutData extends SplitTitle {
     label: string;
   };
   features: IconCard[];
-  buttonText: string;
-  buttonUrl: string;
 }
 
 export interface StatItem {
@@ -234,14 +214,6 @@ export interface FaqData extends SplitTitle {
   id: string;
   label: string;
   description: string;
-  help: {
-    image: string;
-    label: string;
-    title: string;
-    text: string;
-    buttonText: string;
-    buttonUrl: string;
-  };
   items: FaqItem[];
 }
 
@@ -250,7 +222,6 @@ export interface ContactData extends SplitTitle {
   label: string;
   description: string;
   image: string;
-  promises: IconCard[];
   form: {
     title: string;
     titleAccent: string;

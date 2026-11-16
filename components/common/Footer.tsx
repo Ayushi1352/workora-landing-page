@@ -1,5 +1,5 @@
 import Image from "next/image";
-import type { CompanyData, FooterData, LinkItem, ServiceItem } from "@/types/templates.types";
+import type { CompanyData, FooterData, LinkItem } from "@/types/templates.types";
 import { Icon } from "@/components/ui/Icon";
 
 /** Fills `{year}` in the copyright line; cached so the footer can still be prerendered. */
@@ -8,21 +8,19 @@ async function currentYear() {
   return new Date().getFullYear();
 }
 
-const heading = "font-heading text-lg font-bold text-[var(--color-white)]";
-const link = "group inline-flex items-start gap-2 transition-colors hover:text-[var(--color-white)]";
+const heading = "font-heading text-base font-bold text-[var(--color-white)] sm:text-lg";
+const link = "group inline-flex items-start gap-2 transition-colors hover:text-[var(--color-primary-light)]";
 const chevron = "mt-[0.1875rem] size-3.5 shrink-0 text-[var(--color-accent)] transition-transform group-hover:translate-x-0.5";
 
-// The footer shows the white logo, the header menu (`links`), the services and the company contact details.
+// The footer shows the white logo, the header menu (`links`) and the company contact details.
 export const Footer = async ({
   data,
   company,
   links = [],
-  services = [],
 }: {
   data?: FooterData;
   company: CompanyData;
   links?: LinkItem[];
-  services?: ServiceItem[];
 }) => {
   if (!data) return null;
   const copyright = data.copyrightText.replace("{year}", String(await currentYear()));
@@ -31,12 +29,13 @@ export const Footer = async ({
     <footer className="relative isolate overflow-hidden bg-[var(--color-bg-deep)] text-sm text-[var(--color-white-70)]">
       <div aria-hidden="true" className="absolute -right-40 -top-40 -z-10 size-[28rem] rounded-full bg-[var(--color-primary-35)] blur-[8rem]" />
 
-      <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:grid-cols-2 sm:px-6 lg:grid-cols-[1.35fr_0.75fr_1fr_1.15fr] lg:gap-12 lg:px-8 lg:py-16">
-        <div>
+      {/* logo block on its own row below lg; Quick Links and Get In Touch always share one row */}
+      <div className="mx-auto grid max-w-7xl grid-cols-[0.8fr_1.2fr] gap-x-5 gap-y-10 px-4 pb-14 pt-[var(--section-gap)] sm:gap-x-10 sm:px-6 lg:grid-cols-[1.5fr_0.8fr_1.2fr] lg:gap-12 lg:px-8 lg:pb-16">
+        <div className="col-span-2 lg:col-span-1">
           <Image src={company.logoLight} alt={company.logoAlt} width={960} height={240} sizes="220px" className="h-auto w-48" />
           <p className="mt-5 max-w-sm leading-relaxed">{data.description}</p>
           <div className="mt-6 flex gap-2.5">
-            {company.socialLinks.map((social) => (
+            {data.socialLinks.map((social) => (
               <a
                 key={social.id}
                 href={social.url}
@@ -53,7 +52,7 @@ export const Footer = async ({
 
         <nav aria-label={data.quickLinksTitle}>
           <h2 className={heading}>{data.quickLinksTitle}</h2>
-          <ul className="mt-5 grid gap-3">
+          <ul className="mt-4 grid gap-2.5 text-xs sm:mt-5 sm:gap-3 sm:text-sm">
             {links.map((item) => (
               <li key={item.id}>
                 <a href={item.url} className={link}>
@@ -65,33 +64,19 @@ export const Footer = async ({
           </ul>
         </nav>
 
-        <nav aria-label={data.servicesTitle}>
-          <h2 className={heading}>{data.servicesTitle}</h2>
-          <ul className="mt-5 grid gap-3">
-            {services.map((item) => (
-              <li key={item.id}>
-                <a href={data.servicesUrl} className={link}>
-                  <Icon name="LuChevronRight" className={chevron} strokeWidth={2.4} />
-                  {item.title}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </nav>
-
         <div>
           <h2 className={heading}>{data.contactTitle}</h2>
-          <ul className="mt-5 grid gap-4">
+          <ul className="mt-4 grid gap-3 text-xs sm:mt-5 sm:gap-4 sm:text-sm">
             {company.contactItems.map((item) => {
               const external = item.url.startsWith("http");
               const content = (
                 <>
-                  <span className="grid size-10 shrink-0 place-items-center rounded-full bg-[var(--color-white-6)] text-[var(--color-primary-light)] ring-1 ring-[var(--color-white-10)] transition-colors group-hover:bg-[var(--color-primary)] group-hover:text-[var(--color-white)]">
-                    <Icon name={item.icon} className="size-[1.125rem]" />
+                  <span className="grid size-8 shrink-0 place-items-center rounded-full bg-[var(--color-white-6)] sm:size-10 text-[var(--color-primary-light)] ring-1 ring-[var(--color-white-10)] transition-colors group-hover:bg-[var(--color-primary)] group-hover:text-[var(--color-white)]">
+                    <Icon name={item.icon} className="size-3.5 sm:size-[1.125rem]" />
                   </span>
                   <span className="min-w-0">
-                    <span className="block text-xs text-[var(--color-white-60)]">{item.title}</span>
-                    <span className="block break-words font-medium text-[var(--color-white-90)]">{item.lines.join(" ")}</span>
+                    <span className="block text-[0.6875rem] text-[var(--color-white-60)] sm:text-xs">{item.title}</span>
+                    <span className="block break-words font-medium text-[var(--color-white-90)]">{item.lines.map((line) => (<span key={line} className="block">{line}</span>))}</span>
                   </span>
                 </>
               );
@@ -102,12 +87,12 @@ export const Footer = async ({
                       href={item.url}
                       target={external ? "_blank" : undefined}
                       rel={external ? "noopener noreferrer" : undefined}
-                      className="group flex min-w-0 items-start gap-3 transition-colors hover:text-[var(--color-white)]"
+                      className="group flex min-w-0 items-start gap-2 transition-colors sm:gap-3 hover:text-[var(--color-primary-light)]"
                     >
                       {content}
                     </a>
                   ) : (
-                    <div className="flex min-w-0 items-start gap-3">{content}</div>
+                    <div className="flex min-w-0 items-start gap-2 sm:gap-3">{content}</div>
                   )}
                 </li>
               );
@@ -119,7 +104,7 @@ export const Footer = async ({
       <div className="border-t border-[var(--color-white-10)]">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-5 text-center text-xs sm:flex-row sm:px-6 sm:text-left lg:px-8">
           <p>{copyright}</p>
-          <p className="font-accent text-base italic text-[var(--color-white-90)]">{company.tagline}</p>
+          <p className="font-accent text-base italic text-[var(--color-white-90)]">{data.motto.join(" ")}</p>
         </div>
       </div>
     </footer>

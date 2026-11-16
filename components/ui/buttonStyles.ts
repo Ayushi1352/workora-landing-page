@@ -7,9 +7,9 @@ export const buttonStyles = {
   primary: `${base} border-[var(--color-primary)] bg-[var(--color-primary)] text-[var(--color-white)] shadow-[0_0.875rem_2rem_-0.875rem_var(--color-shadow-button)] hover:border-[var(--color-heading)] hover:bg-[var(--color-heading)]`,
   /** outlined navy button for light backgrounds */
   outline: `${base} border-[var(--color-heading)] bg-transparent text-[var(--color-heading)] hover:bg-[var(--color-heading)] hover:text-[var(--color-white)]`,
-  /** white button for the blue and dark panels */
-  light: `${base} border-[var(--color-white)] bg-[var(--color-white)] text-[var(--color-heading)] hover:bg-transparent hover:text-[var(--color-white)]`,
+  /** white button for the blue and dark panels; turns brand blue on hover */
+  light: `${base} border-[var(--color-white)] bg-[var(--color-white)] text-[var(--color-heading)] hover:border-[var(--color-primary)] hover:bg-[var(--color-primary)] hover:text-[var(--color-white)]`,
 };
 
-/** arrow that nudges right when its button is hovered */
-export const arrowClass = "size-4 transition-transform duration-300 group-hover:translate-x-1";
+/** arrow inside a button that turns up-right on hover */
+export const arrowClass = "size-4 shrink-0 transition-transform duration-300 group-hover:-rotate-45";

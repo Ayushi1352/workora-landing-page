@@ -15,7 +15,6 @@
     },
     "company": {
       "name": "Workora",
-      "tagline": "People Today. Stronger Businesses Tomorrow.",
       "logo": "/images/logo.webp",
       "logoLight": "/images/logo-white.webp",
       "logoAlt": "Workora HR Consultancy",
@@ -47,24 +46,23 @@
           "id": "working-hours",
           "icon": "LuClock",
           "title": "Working Hours",
-          "lines": ["Mon - Sat: 9:00 AM - 6:00 PM,", "Sunday: Closed"],
+          "lines": ["Mon - Sat: 9:00 AM - 6:00 PM", "Sunday: Closed"],
           "url": ""
         }
-      ],
-      "socialLinks": [
-        { "id": "facebook", "icon": "FaFacebookF", "label": "Facebook", "url": "https://www.facebook.com/" },
-        { "id": "linkedin", "icon": "FaLinkedinIn", "label": "LinkedIn", "url": "https://www.linkedin.com/" },
-        { "id": "instagram", "icon": "FaInstagram", "label": "Instagram", "url": "https://www.instagram.com/" },
-        { "id": "youtube", "icon": "FaYoutube", "label": "YouTube", "url": "https://www.youtube.com/" }
       ]
     },
     "Footer": {
       "description": "Connecting the right talent with the right opportunities. We help businesses build stronger teams and empower professionals to achieve their career goals.",
       "quickLinksTitle": "Quick Links",
-      "servicesTitle": "Our Services",
-      "servicesUrl": "#services",
       "contactTitle": "Get In Touch",
-      "copyrightText": "© {year} Workora. All Rights Reserved. Powered by Lestow."
+      "socialLinks": [
+        { "id": "facebook", "icon": "FaFacebookF", "label": "Facebook", "url": "https://www.facebook.com/" },
+        { "id": "linkedin", "icon": "FaLinkedinIn", "label": "LinkedIn", "url": "https://www.linkedin.com/" },
+        { "id": "instagram", "icon": "FaInstagram", "label": "Instagram", "url": "https://www.instagram.com/" },
+        { "id": "youtube", "icon": "FaYoutube", "label": "YouTube", "url": "https://www.youtube.com/" }
+      ],
+      "copyrightText": "© {year} Workora. All Rights Reserved. Powered by Lestow.",
+      "motto": ["People Today.", "Stronger Businesses Tomorrow."]
     }
   },
   "categories": {
@@ -97,31 +95,14 @@
           "variants": {
             "HRConsultancyHero1": {
               "id": "home",
-              "label": "People Today. Stronger Businesses Tomorrow.",
               "titleTop": "Strategic",
               "titleAccent": "HR Solutions",
               "titleBottom": "for Your Growing Business",
-              "description": "We help businesses attract, develop and retain the right talent with tailored HR strategies that drive long-term success.",
+              "description": "Tailored HR strategies to hire, grow and keep the right people.",
               "buttonText": "Contact Us",
               "buttonUrl": "#contact",
-              "callLabel": "Call our help line",
-              "images": {
-                "portrait": "/images/hero-woman.webp",
-                "portraitAlt": "Smiling Workora HR consultant holding a tablet",
-                "top": "/images/hero-handshake.webp",
-                "topAlt": "A new hire shaking hands with a hiring manager",
-                "bottom": "/images/hero-team.webp",
-                "bottomAlt": "A team working together at their laptops"
-              },
-              "trust": {
-                "avatars": ["/images/client-arjun-mehta.webp", "/images/client-priya-sharma.webp", "/images/client-karan-malhotra.webp"],
-                "value": "500+",
-                "text": "businesses trust Workora"
-              },
-              "card": {
-                "value": "12K+",
-                "label": "Candidates Placed"
-              }
+              "image": "/images/hero-office.webp",
+              "imageAlt": "A Workora consultant welcoming a new hire with a handshake in a bright office"
             }
           }
         },
@@ -132,7 +113,7 @@
               "label": "About Us",
               "titleTop": "Empowering Careers",
               "titleAccent": "Building Stronger Businesses",
-              "description": "At Workora, we connect talent with opportunity, fostering growth, success, and a brighter future for individuals and businesses alike. Our people-first approach helps organizations build high-performing teams and enables professionals to achieve their career goals.",
+              "description": "At Workora, we connect talent with opportunity, helping businesses build high-performing teams and professionals reach their career goals.",
               "image": "/images/about-meeting.webp",
               "imageAlt": "Workora consultants discussing hiring plans with a client",
               "badge": {
@@ -144,17 +125,15 @@
                   "id": "talent",
                   "icon": "LuUsers",
                   "title": "Connecting Talent with Opportunity",
-                  "text": "We bridge the gap between skilled professionals and forward-thinking companies, ensuring the right fit for long-term success."
+                  "text": "We match skilled professionals with forward-thinking companies for the right long-term fit."
                 },
                 {
                   "id": "partner",
                   "icon": "LuTrendingUp",
                   "title": "Your Partner in Workforce Success",
-                  "text": "We provide strategic HR solutions that help businesses grow, improve workforce performance, and create lasting impact."
+                  "text": "Strategic HR solutions that help businesses grow and perform better."
                 }
-              ],
-              "buttonText": "Contact Us",
-              "buttonUrl": "#contact"
+              ]
             }
           }
         },
@@ -371,14 +350,6 @@
               "titleTop": "Frequently Asked",
               "titleAccent": "Questions",
               "description": "Find answers about our hiring solutions, candidate support, and working with Workora.",
-              "help": {
-                "image": "/images/faq-experts.webp",
-                "label": "Need More Help?",
-                "title": "Talk to Our Experts",
-                "text": "Our team can help you find the right next step for your hiring needs.",
-                "buttonText": "Contact Us",
-                "buttonUrl": "#contact"
-              },
               "items": [
                 {
                   "id": "services",
@@ -422,12 +393,7 @@
               "titleTop": "Let’s Start a",
               "titleAccent": "Conversation",
               "description": "We connect talent with opportunity, fostering growth, success, and a brighter future for individuals and businesses alike.",
-              "image": "/images/contact-office.webp",
-              "promises": [
-                { "id": "right-talent", "icon": "LuUserCheck", "title": "Right Talent", "text": "Connect with pre-screened and qualified professionals." },
-                { "id": "quick-response", "icon": "LuClock", "title": "Quick Response", "text": "Our team will get back to you within 24 hours." },
-                { "id": "no-obligation", "icon": "LuShieldCheck", "title": "No Obligation", "text": "Get expert advice with no commitment." }
-              ],
+              "image": "/images/contact-team.webp",
               "form": {
                 "title": "Send Us",
                 "titleAccent": "a Message",

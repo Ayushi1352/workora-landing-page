@@ -14,10 +14,10 @@ export const ProcessSection = ({ data }: { data?: ProcessData }) => {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading align="center" label={data.label} titleTop={data.titleTop} titleAccent={data.titleAccent} description={data.description} />
 
-        <ol className="relative mt-12 grid gap-8 sm:grid-cols-2 sm:gap-6 lg:mt-14 lg:grid-cols-4">
+        <ol className="relative mt-12 grid gap-8 sm:grid-cols-2 sm:gap-6 md:grid-cols-4 lg:mt-14">
           {/* the dashed line through the step circles: down the left on phones, across on desktop */}
           <span aria-hidden="true" className="absolute bottom-8 left-8 top-8 w-0 border-l-2 border-dashed border-[var(--color-primary-20)] sm:hidden" />
-          <span aria-hidden="true" className="absolute left-[12.5%] right-[12.5%] top-8 hidden border-t-2 border-dashed border-[var(--color-primary-20)] lg:block" />
+          <span aria-hidden="true" className="absolute left-[12.5%] right-[12.5%] top-8 hidden border-t-2 border-dashed border-[var(--color-primary-20)] md:block" />
 
           {data.steps.map((step, index) => (
             <li key={step.id} data-reveal data-reveal-delay={index * 120} className="group relative flex gap-5 sm:block sm:text-center">
