@@ -27,7 +27,7 @@ export const WhySection = ({ data }: { data?: WhyData }) => {
         </div>
 
         <div data-reveal className="relative min-h-[24rem] overflow-hidden rounded-[2rem] sm:min-h-[28rem] lg:min-h-0">
-          <Image quality={85} src={data.image} alt={data.imageAlt} fill sizes="(min-width: 1024px) 380px, (min-width: 640px) 46vw, 92vw" className="object-cover" />
+          <Image quality={90} src={data.image} alt={data.imageAlt} fill sizes="(min-width: 1024px) 380px, (min-width: 640px) 46vw, 92vw" className="object-cover" />
           <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-[var(--color-dark-85)] via-[var(--color-dark-0)] to-[var(--color-dark-0)]" />
           <figure className="absolute inset-x-4 bottom-4 sm:inset-x-5 sm:bottom-5">
             <Icon name="LuQuote" className="size-8 text-[var(--color-accent)]" strokeWidth={2} />

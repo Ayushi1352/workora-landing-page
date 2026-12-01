@@ -24,7 +24,7 @@ export const TeamSection = ({ data }: { data?: TeamData }) => {
             <li key={member.id} data-reveal data-reveal-delay={index * 100} className="group">
               <div className="relative aspect-[370/352] overflow-hidden rounded-[1.75rem] bg-[var(--color-bg-alt)]">
                 <Image
-                  quality={85}
+                  quality={90}
                   src={member.image}
                   alt={member.name}
                   fill

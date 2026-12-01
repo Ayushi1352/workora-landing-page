@@ -1,7 +1,7 @@
-import type { SplitTitle } from "@/types/templates.types";
-
-type Props = SplitTitle & {
+type Props = {
   label: string;
+  titleTop: string;
+  titleAccent: string;
   description?: string;
   align?: "left" | "center";
   tone?: "dark" | "light";
@@ -16,7 +16,7 @@ export const AccentWords = ({ children, light = false }: { children: string; lig
 );
 
 /** The small label above every title: a short line, an amber dot and uppercase words */
-export const Eyebrow = ({ children, light = false, center = false }: { children: string; light?: boolean; center?: boolean }) => {
+const Eyebrow = ({ children, light = false, center = false }: { children: string; light?: boolean; center?: boolean }) => {
   const mark = (
     <span aria-hidden="true" className={`flex items-center gap-1 ${center ? "last:flex-row-reverse" : ""}`}>
       <span className="h-0.5 w-6 rounded-full bg-current" />
@@ -41,7 +41,7 @@ export const Eyebrow = ({ children, light = false, center = false }: { children:
   Section intro used across the page: the label, a bold title whose highlighted words are set in an italic serif,
   and optional text. `tone="light"` is for the dark sections.
 */
-export const SectionHeading = ({ label, titleTop, titleAccent, titleBottom, description, align = "left", tone = "dark", className = "" }: Props) => {
+export const SectionHeading = ({ label, titleTop, titleAccent, description, align = "left", tone = "dark", className = "" }: Props) => {
   const center = align === "center";
   const light = tone === "light";
 
@@ -56,7 +56,6 @@ export const SectionHeading = ({ label, titleTop, titleAccent, titleBottom, desc
         }`}
       >
         {titleTop} <AccentWords light={light}>{titleAccent}</AccentWords>
-        {titleBottom && ` ${titleBottom}`}
       </h2>
       {description && (
         <p className={`mt-4 text-[0.9375rem] leading-relaxed sm:text-[1.0625rem] ${light ? "text-[var(--color-white-70)]" : "text-[var(--color-text-muted)]"}`}>

@@ -37,10 +37,8 @@
 
   /* Overlays */
   --color-primary-8: rgba(50, 88, 163, 0.08);
-  --color-primary-12: rgba(50, 88, 163, 0.12);
   --color-primary-20: rgba(50, 88, 163, 0.2);
   --color-primary-35: rgba(50, 88, 163, 0.35);
-  --color-accent-15: rgba(232, 163, 61, 0.15);
   --color-dark-0: rgba(16, 26, 55, 0);
   --color-dark-60: rgba(16, 26, 55, 0.6);
   --color-dark-85: rgba(16, 26, 55, 0.85);
@@ -55,7 +53,6 @@
   --color-white-90: rgba(255, 255, 255, 0.9);
 
   /* Shadows */
-  --color-shadow-soft: rgba(16, 26, 55, 0.08);
   --color-shadow-card: rgba(37, 63, 122, 0.18);
   --color-shadow-photo: rgba(16, 26, 55, 0.28);
   --color-shadow-button: rgba(50, 88, 163, 0.45);

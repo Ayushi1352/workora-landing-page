@@ -16,7 +16,7 @@ export const ContactSection = ({ data, form, company }: { data?: ContactData; fo
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid overflow-hidden rounded-[2rem] bg-[var(--color-bg-main)] shadow-[0_2.5rem_5rem_-3rem_var(--color-shadow-photo)] ring-1 ring-[var(--color-border-warm)] lg:grid-cols-[0.95fr_1.05fr] lg:rounded-[2.5rem]">
           <div className="relative isolate flex flex-col overflow-hidden bg-[var(--color-primary-dark)] p-6 sm:p-10 lg:p-12">
-            <Image quality={70} src={data.image} alt="" fill sizes="(min-width: 1024px) 600px, 100vw" className="-z-20 object-cover opacity-25" />
+            <Image quality={75} src={data.image} alt="" fill sizes="(min-width: 1024px) 600px, 100vw" className="-z-20 object-cover opacity-25" />
             <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-br from-[var(--color-primary-dark)] via-[var(--color-dark-85)] to-[var(--color-bg-dark)]" />
 
             <SectionHeading tone="light" label={data.label} titleTop={data.titleTop} titleAccent={data.titleAccent} description={data.description} />

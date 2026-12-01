@@ -14,39 +14,50 @@
       "lang": "en"
     },
     "company": {
-      "name": "Workora",
       "logo": "/images/logo.webp",
       "logoLight": "/images/logo-white.webp",
       "logoAlt": "Workora HR Consultancy",
       "logoWidth": 1068,
       "logoHeight": 246,
+      "logoLightWidth": 960,
+      "logoLightHeight": 240,
       "contactItems": [
         {
           "id": "location",
           "icon": "LuMapPin",
           "title": "Our Location",
-          "lines": ["123 Workora Avenue,", "New York, NY 10001, USA"],
+          "lines": [
+            "123 Workora Avenue,",
+            "New York, NY 10001, USA"
+          ],
           "url": "https://www.google.com/maps?q=123%20Workora%20Avenue%2C%20New%20York%2C%20NY%2010001%2C%20USA"
         },
         {
           "id": "call-us",
           "icon": "LuPhone",
           "title": "Help Line",
-          "lines": ["+1 00000000"],
+          "lines": [
+            "+1 00000000"
+          ],
           "url": "tel:+100000000"
         },
         {
           "id": "email-us",
           "icon": "LuMail",
           "title": "Email Us",
-          "lines": ["info@xyz.com"],
+          "lines": [
+            "info@xyz.com"
+          ],
           "url": "mailto:info@xyz.com"
         },
         {
           "id": "working-hours",
           "icon": "LuClock",
           "title": "Working Hours",
-          "lines": ["Mon - Sat: 9:00 AM - 6:00 PM", "Sunday: Closed"],
+          "lines": [
+            "Mon - Sat: 9:00 AM - 6:00 PM",
+            "Sunday: Closed"
+          ],
           "url": ""
         }
       ]
@@ -56,13 +67,36 @@
       "quickLinksTitle": "Quick Links",
       "contactTitle": "Get In Touch",
       "socialLinks": [
-        { "id": "facebook", "icon": "FaFacebookF", "label": "Facebook", "url": "https://www.facebook.com/" },
-        { "id": "linkedin", "icon": "FaLinkedinIn", "label": "LinkedIn", "url": "https://www.linkedin.com/" },
-        { "id": "instagram", "icon": "FaInstagram", "label": "Instagram", "url": "https://www.instagram.com/" },
-        { "id": "youtube", "icon": "FaYoutube", "label": "YouTube", "url": "https://www.youtube.com/" }
+        {
+          "id": "facebook",
+          "icon": "FaFacebookF",
+          "label": "Facebook",
+          "url": "https://www.facebook.com/"
+        },
+        {
+          "id": "linkedin",
+          "icon": "FaLinkedinIn",
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/"
+        },
+        {
+          "id": "instagram",
+          "icon": "FaInstagram",
+          "label": "Instagram",
+          "url": "https://www.instagram.com/"
+        },
+        {
+          "id": "youtube",
+          "icon": "FaYoutube",
+          "label": "YouTube",
+          "url": "https://www.youtube.com/"
+        }
       ],
       "copyrightText": "© {year} Workora. All Rights Reserved. Powered by Lestow.",
-      "motto": ["People Today.", "Stronger Businesses Tomorrow."]
+      "motto": [
+        "People Today.",
+        "Stronger Businesses Tomorrow."
+      ]
     }
   },
   "categories": {
@@ -74,13 +108,41 @@
               "logoUrl": "/",
               "homeLabel": "Workora — back to top",
               "navLinks": [
-                { "id": "home", "label": "Home", "url": "#home" },
-                { "id": "about-us", "label": "About Us", "url": "#about" },
-                { "id": "services", "label": "Services", "url": "#services" },
-                { "id": "team", "label": "Team", "url": "#team" },
-                { "id": "testimonials", "label": "Testimonials", "url": "#testimonials" },
-                { "id": "faqs", "label": "FAQs", "url": "#faqs" },
-                { "id": "contact-us", "label": "Contact Us", "url": "#contact" }
+                {
+                  "id": "home",
+                  "label": "Home",
+                  "url": "#home"
+                },
+                {
+                  "id": "about-us",
+                  "label": "About Us",
+                  "url": "#about"
+                },
+                {
+                  "id": "services",
+                  "label": "Services",
+                  "url": "#services"
+                },
+                {
+                  "id": "team",
+                  "label": "Team",
+                  "url": "#team"
+                },
+                {
+                  "id": "testimonials",
+                  "label": "Testimonials",
+                  "url": "#testimonials"
+                },
+                {
+                  "id": "faqs",
+                  "label": "FAQs",
+                  "url": "#faqs"
+                },
+                {
+                  "id": "contact-us",
+                  "label": "Contact Us",
+                  "url": "#contact"
+                }
               ],
               "buttonText": "Contact Us",
               "buttonUrl": "#contact",
@@ -147,10 +209,30 @@
               "description": "Our numbers reflect the trust businesses and professionals place in us, and the positive impact we create together.",
               "image": "/images/impact-bg.webp",
               "stats": [
-                { "id": "clients", "icon": "LuSmile", "value": "500+", "label": "Happy Clients" },
-                { "id": "placed", "icon": "LuUserCheck", "value": "12K+", "label": "Candidates Placed" },
-                { "id": "years", "icon": "LuAward", "value": "25+", "label": "Years of Experience" },
-                { "id": "satisfaction", "icon": "LuHeartHandshake", "value": "98%", "label": "Client Satisfaction" }
+                {
+                  "id": "clients",
+                  "icon": "LuSmile",
+                  "value": "500+",
+                  "label": "Happy Clients"
+                },
+                {
+                  "id": "placed",
+                  "icon": "LuUserCheck",
+                  "value": "12K+",
+                  "label": "Candidates Placed"
+                },
+                {
+                  "id": "years",
+                  "icon": "LuAward",
+                  "value": "25+",
+                  "label": "Years of Experience"
+                },
+                {
+                  "id": "satisfaction",
+                  "icon": "LuHeartHandshake",
+                  "value": "98%",
+                  "label": "Client Satisfaction"
+                }
               ]
             }
           }
@@ -275,10 +357,34 @@
               "titleAccent": "to Results",
               "description": "Share your hiring needs with us and our experts will provide a customized solution with the right candidates for your business.",
               "steps": [
-                { "id": "submit", "number": "01", "icon": "LuFileText", "title": "Submit Enquiry", "text": "Fill out the form with your requirements." },
-                { "id": "consult", "number": "02", "icon": "LuMessagesSquare", "title": "Our Consultation", "text": "Our experts will understand your hiring needs." },
-                { "id": "quote", "number": "03", "icon": "LuClipboardCheck", "title": "Get a Custom Quote", "text": "Receive a tailored solution within 24 hours." },
-                { "id": "hire", "number": "04", "icon": "LuRocket", "title": "Start Hiring", "text": "Begin the hiring process with the right talent." }
+                {
+                  "id": "submit",
+                  "number": "01",
+                  "icon": "LuFileText",
+                  "title": "Submit Enquiry",
+                  "text": "Fill out the form with your requirements."
+                },
+                {
+                  "id": "consult",
+                  "number": "02",
+                  "icon": "LuMessagesSquare",
+                  "title": "Our Consultation",
+                  "text": "Our experts will understand your hiring needs."
+                },
+                {
+                  "id": "quote",
+                  "number": "03",
+                  "icon": "LuClipboardCheck",
+                  "title": "Get a Custom Quote",
+                  "text": "Receive a tailored solution within 24 hours."
+                },
+                {
+                  "id": "hire",
+                  "number": "04",
+                  "icon": "LuRocket",
+                  "title": "Start Hiring",
+                  "text": "Begin the hiring process with the right talent."
+                }
               ]
             }
           }
@@ -292,10 +398,30 @@
               "titleAccent": "Make the Difference",
               "description": "A passionate team of experts dedicated to connecting talent with opportunity and driving success for individuals and businesses.",
               "members": [
-                { "id": "ryan-carter", "name": "Ryan Carter", "role": "HR Director", "image": "/images/team-ryan-carter.webp" },
-                { "id": "james-mitchell", "name": "James Mitchell", "role": "Talent Manager", "image": "/images/team-james-mitchell.webp" },
-                { "id": "ethan-brooks", "name": "Ethan Brooks", "role": "Payroll Specialist", "image": "/images/team-ethan-brooks.webp" },
-                { "id": "daniel-foster", "name": "Daniel Foster", "role": "Compliance Officer", "image": "/images/team-daniel-foster.webp" }
+                {
+                  "id": "ryan-carter",
+                  "name": "Ryan Carter",
+                  "role": "HR Director",
+                  "image": "/images/team-ryan-carter.webp"
+                },
+                {
+                  "id": "james-mitchell",
+                  "name": "James Mitchell",
+                  "role": "Talent Manager",
+                  "image": "/images/team-james-mitchell.webp"
+                },
+                {
+                  "id": "ethan-brooks",
+                  "name": "Ethan Brooks",
+                  "role": "Payroll Specialist",
+                  "image": "/images/team-ethan-brooks.webp"
+                },
+                {
+                  "id": "daniel-foster",
+                  "name": "Daniel Foster",
+                  "role": "Compliance Officer",
+                  "image": "/images/team-daniel-foster.webp"
+                }
               ]
             }
           }
@@ -308,7 +434,7 @@
               "titleTop": "Success Stories from Our",
               "titleAccent": "Clients and Candidates",
               "description": "Trusted by businesses and professionals, our services have made meaningful impact on careers and organizations.",
-              "ratingValue": "5.0",
+              "rating": 5,
               "ratingText": "Average rating from our clients and candidates",
               "previousLabel": "Previous testimonial",
               "nextLabel": "Next testimonial",
@@ -320,7 +446,7 @@
                   "role": "HR Manager, TechNova Solutions",
                   "avatar": "/images/client-arjun-mehta.webp",
                   "quote": "Workora helped us find the right talent quickly and efficiently. Their professionalism and understanding of our requirements made the entire hiring process seamless.",
-                  "rating": 5
+                  "stars": 5
                 },
                 {
                   "id": "priya-sharma",
@@ -328,7 +454,7 @@
                   "role": "Marketing Executive",
                   "avatar": "/images/client-priya-sharma.webp",
                   "quote": "The team at Workora truly understands career goals. They guided me at every step and helped me secure a role that perfectly matches my skills and aspirations.",
-                  "rating": 5
+                  "stars": 5
                 },
                 {
                   "id": "karan-malhotra",
@@ -336,7 +462,7 @@
                   "role": "Director, GrowthEdge Media",
                   "avatar": "/images/client-karan-malhotra.webp",
                   "quote": "We have been working with Workora for over 3 years. Their commitment, speed, and quality of candidates have been exceptional. Highly recommended!",
-                  "rating": 5
+                  "stars": 5
                 }
               ]
             }
@@ -406,11 +532,31 @@
           "variants": {
             "HRConsultancyContactForm1": {
               "fields": {
-                "firstName": { "label": "First Name", "placeholder": "Enter your first name", "required": true },
-                "lastName": { "label": "Last Name", "placeholder": "Enter your last name", "required": true },
-                "phone": { "label": "Phone Number", "placeholder": "Enter your phone number", "required": true },
-                "email": { "label": "Email Address", "placeholder": "Enter your email address", "required": true },
-                "message": { "label": "Message", "placeholder": "Write message...", "required": true }
+                "firstName": {
+                  "label": "First Name",
+                  "placeholder": "Enter your first name",
+                  "required": true
+                },
+                "lastName": {
+                  "label": "Last Name",
+                  "placeholder": "Enter your last name",
+                  "required": true
+                },
+                "phone": {
+                  "label": "Phone Number",
+                  "placeholder": "Enter your phone number",
+                  "required": true
+                },
+                "email": {
+                  "label": "Email Address",
+                  "placeholder": "Enter your email address",
+                  "required": true
+                },
+                "message": {
+                  "label": "Message",
+                  "placeholder": "Write message...",
+                  "required": true
+                }
               },
               "button": "Submit Message",
               "sending": "Sending...",
@@ -431,16 +577,46 @@
           "pages": {
             "home": {
               "components": [
-                { "key": "Hero", "component": "HRConsultancyHero1" },
-                { "key": "About", "component": "HRConsultancyAbout1" },
-                { "key": "Impact", "component": "HRConsultancyImpact1" },
-                { "key": "Services", "component": "HRConsultancyServices1" },
-                { "key": "Why", "component": "HRConsultancyWhy1" },
-                { "key": "Process", "component": "HRConsultancyProcess1" },
-                { "key": "Team", "component": "HRConsultancyTeam1" },
-                { "key": "Testimonials", "component": "HRConsultancyTestimonials1" },
-                { "key": "Faq", "component": "HRConsultancyFaq1" },
-                { "key": "Contact", "component": "HRConsultancyContact1" }
+                {
+                  "key": "Hero",
+                  "component": "HRConsultancyHero1"
+                },
+                {
+                  "key": "About",
+                  "component": "HRConsultancyAbout1"
+                },
+                {
+                  "key": "Impact",
+                  "component": "HRConsultancyImpact1"
+                },
+                {
+                  "key": "Services",
+                  "component": "HRConsultancyServices1"
+                },
+                {
+                  "key": "Why",
+                  "component": "HRConsultancyWhy1"
+                },
+                {
+                  "key": "Process",
+                  "component": "HRConsultancyProcess1"
+                },
+                {
+                  "key": "Team",
+                  "component": "HRConsultancyTeam1"
+                },
+                {
+                  "key": "Testimonials",
+                  "component": "HRConsultancyTestimonials1"
+                },
+                {
+                  "key": "Faq",
+                  "component": "HRConsultancyFaq1"
+                },
+                {
+                  "key": "Contact",
+                  "component": "HRConsultancyContact1"
+                }
               ]
             }
           }

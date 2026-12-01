@@ -26,7 +26,6 @@ export interface ContactItem {
   icon: string;
   title: string;
   lines: string[];
-  /** empty when the item is information only (opening hours) */
   url: string;
 }
 
@@ -38,12 +37,13 @@ export interface SocialLink {
 }
 
 export interface CompanyData {
-  name: string;
   logo: string;
   logoLight: string;
   logoAlt: string;
   logoWidth: number;
   logoHeight: number;
+  logoLightWidth: number;
+  logoLightHeight: number;
   contactItems: ContactItem[];
 }
 
@@ -53,7 +53,6 @@ export interface FooterData {
   contactTitle: string;
   socialLinks: SocialLink[];
   copyrightText: string;
-  /** the short phrases on the right of the copyright bar */
   motto: string[];
 }
 
@@ -69,13 +68,6 @@ export interface HeaderData {
   closeMenuLabel: string;
 }
 
-/** Title split around the words shown in the italic serif ("Strategic" + "HR Solutions" + "for Your …") */
-export interface SplitTitle {
-  titleTop: string;
-  titleAccent: string;
-  titleBottom?: string;
-}
-
 export interface IconCard {
   id: string;
   icon: string;
@@ -83,8 +75,11 @@ export interface IconCard {
   text: string;
 }
 
-export interface HeroData extends SplitTitle {
+export interface HeroData {
   id: string;
+  titleTop: string;
+  titleAccent: string;
+  titleBottom: string;
   description: string;
   buttonText: string;
   buttonUrl: string;
@@ -92,9 +87,11 @@ export interface HeroData extends SplitTitle {
   imageAlt: string;
 }
 
-export interface AboutData extends SplitTitle {
+export interface AboutData {
   id: string;
   label: string;
+  titleTop: string;
+  titleAccent: string;
   description: string;
   image: string;
   imageAlt: string;
@@ -112,9 +109,11 @@ export interface StatItem {
   label: string;
 }
 
-export interface ImpactData extends SplitTitle {
+export interface ImpactData {
   id: string;
   label: string;
+  titleTop: string;
+  titleAccent: string;
   description: string;
   image: string;
   stats: StatItem[];
@@ -127,9 +126,11 @@ export interface ServiceItem {
   image: string;
 }
 
-export interface ServicesData extends SplitTitle {
+export interface ServicesData {
   id: string;
   label: string;
+  titleTop: string;
+  titleAccent: string;
   description: string;
   buttonText: string;
   buttonUrl: string;
@@ -139,9 +140,11 @@ export interface ServicesData extends SplitTitle {
   items: ServiceItem[];
 }
 
-export interface WhyData extends SplitTitle {
+export interface WhyData {
   id: string;
   label: string;
+  titleTop: string;
+  titleAccent: string;
   description: string;
   image: string;
   imageAlt: string;
@@ -162,9 +165,11 @@ export interface ProcessStep {
   text: string;
 }
 
-export interface ProcessData extends SplitTitle {
+export interface ProcessData {
   id: string;
   label: string;
+  titleTop: string;
+  titleAccent: string;
   description: string;
   steps: ProcessStep[];
 }
@@ -176,9 +181,11 @@ export interface TeamMember {
   image: string;
 }
 
-export interface TeamData extends SplitTitle {
+export interface TeamData {
   id: string;
   label: string;
+  titleTop: string;
+  titleAccent: string;
   description: string;
   members: TeamMember[];
 }
@@ -189,14 +196,16 @@ export interface TestimonialItem {
   role: string;
   avatar: string;
   quote: string;
-  rating: number;
+  stars: number;
 }
 
-export interface TestimonialsData extends SplitTitle {
+export interface TestimonialsData {
   id: string;
   label: string;
+  titleTop: string;
+  titleAccent: string;
   description: string;
-  ratingValue: string;
+  rating: number;
   ratingText: string;
   previousLabel: string;
   nextLabel: string;
@@ -210,16 +219,20 @@ export interface FaqItem {
   answer: string;
 }
 
-export interface FaqData extends SplitTitle {
+export interface FaqData {
   id: string;
   label: string;
+  titleTop: string;
+  titleAccent: string;
   description: string;
   items: FaqItem[];
 }
 
-export interface ContactData extends SplitTitle {
+export interface ContactData {
   id: string;
   label: string;
+  titleTop: string;
+  titleAccent: string;
   description: string;
   image: string;
   form: {

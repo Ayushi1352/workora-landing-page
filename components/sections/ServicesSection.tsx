@@ -53,7 +53,7 @@ export const ServicesSection = ({ data }: { data?: ServicesData }) => {
             >
               <div className="relative aspect-[2/1] overflow-hidden rounded-[1.125rem]">
                 <Image
-                  quality={85}
+                  quality={90}
                   src={service.image}
                   alt=""
                   fill

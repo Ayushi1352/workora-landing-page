@@ -10,7 +10,7 @@ export const ImpactSection = ({ data }: { data?: ImpactData }) => {
 
   return (
     <section id={data.id} className="relative isolate overflow-hidden bg-[var(--color-bg-dark)] py-[var(--section-gap)]">
-      <Image quality={60} src={data.image} alt="" fill sizes="100vw" className="-z-20 object-cover opacity-20" />
+      <Image quality={75} src={data.image} alt="" fill sizes="100vw" className="-z-20 object-cover opacity-20" />
       <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[var(--color-bg-dark)] via-[var(--color-dark-92)] to-[var(--color-dark-85)]" />
 
       <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:items-center lg:gap-16 lg:px-8">

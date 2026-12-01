@@ -25,7 +25,7 @@ export const AboutSection = ({ data }: { data?: AboutData }) => {
           {/* soft blue block peeking out on the left of the photo; it stays within the photo's height so the section's top and bottom space match the others */}
           <div aria-hidden="true" className="absolute -left-6 bottom-10 hidden h-3/4 w-3/4 rounded-[2.5rem] bg-[var(--color-bg-alt)] lg:block" />
           <div className="relative aspect-[4/3.3] overflow-hidden rounded-[1.75rem] sm:aspect-[16/9] lg:aspect-auto lg:h-full lg:min-h-[26rem] lg:rounded-[2.5rem]">
-            <Image quality={85} src={data.image} alt={data.imageAlt} fill sizes="(min-width: 1024px) 560px, 92vw" className="object-cover" />
+            <Image quality={90} src={data.image} alt={data.imageAlt} fill sizes="(min-width: 1024px) 560px, 92vw" className="object-cover" />
           </div>
           {/* rests inside the photo's lower edge, so it never pushes past the section's bottom space */}
           <div className="absolute -right-6 bottom-8 hidden lg:block">{badge}</div>

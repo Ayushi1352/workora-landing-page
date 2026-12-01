@@ -56,9 +56,9 @@ export const TestimonialsSection = ({ data }: { data?: TestimonialsData }) => {
 
           <div data-reveal className="mt-6 flex flex-wrap items-center justify-between gap-6 border-t border-[var(--color-white-10)] pt-6">
             <div className="flex items-center gap-4">
-              <span className="font-heading text-[2.5rem] font-extrabold leading-none tracking-[-0.03em] text-[var(--color-white)]">{data.ratingValue}</span>
+              <span className="font-heading text-[2.5rem] font-extrabold leading-none tracking-[-0.03em] text-[var(--color-white)]">{data.rating.toFixed(1)}</span>
               <span>
-                <Stars count={5} />
+                <Stars count={Math.round(data.rating)} />
                 <span className="mt-1.5 block max-w-[13rem] text-sm leading-snug text-[var(--color-white-70)]">{data.ratingText}</span>
               </span>
             </div>
@@ -100,7 +100,7 @@ export const TestimonialsSection = ({ data }: { data?: TestimonialsData }) => {
                         current ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-3 opacity-0"
                       }`}
                     >
-                      <Stars count={item.rating} />
+                      <Stars count={item.stars} />
                       <blockquote className="mt-3 text-[1.0625rem] font-medium leading-relaxed text-[var(--color-heading)] sm:text-[1.1875rem]">“{item.quote}”</blockquote>
                       <figcaption className="mt-5 flex items-center gap-4 border-t border-[var(--color-border)] pt-5">
                         <Image src={item.avatar} alt="" width={80} height={80} className="size-12 rounded-full object-cover ring-[0.1875rem] ring-[var(--color-bg-soft)]" />

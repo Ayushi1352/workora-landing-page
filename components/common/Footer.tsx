@@ -32,7 +32,7 @@ export const Footer = async ({
       {/* logo block on its own row below lg; Quick Links and Get In Touch always share one row */}
       <div className="mx-auto grid max-w-7xl grid-cols-[0.8fr_1.2fr] gap-x-5 gap-y-10 px-4 pb-14 pt-[var(--section-gap)] sm:gap-x-10 sm:px-6 lg:grid-cols-[1.5fr_0.8fr_1.2fr] lg:gap-12 lg:px-8 lg:pb-16">
         <div className="col-span-2 lg:col-span-1">
-          <Image src={company.logoLight} alt={company.logoAlt} width={960} height={240} sizes="220px" className="h-auto w-48" />
+          <Image src={company.logoLight} alt={company.logoAlt} width={company.logoLightWidth} height={company.logoLightHeight} sizes="220px" className="h-auto w-48" />
           <p className="mt-5 max-w-sm leading-relaxed">{data.description}</p>
           <div className="mt-6 flex gap-2.5">
             {data.socialLinks.map((social) => (
